@@ -1,6 +1,6 @@
 Welcome to the ViennaJuliaMeetup wiki!
 
-#### 28. 7.
+#### Next meetup: Tuesday, July 28th
 One or more of
 * Overview over functional programming in Julia / Packages for functional programming
 * Introduction to macros
@@ -14,6 +14,8 @@ One or more of
 * Overview over the package landscape / or for a specific topic (like graphics / plotting)
 * What is new in Julia 0.4?
 
+
+***
 ### Past meetings
-#### 23.6.
+#### June 23rd
 * [Basic intro to julia](https://github.com/rened/ViennaJuliaMeetup/blob/master/notebooks/2015%20June%20-%20Julia%20in%2020%20cells.ipynb)
