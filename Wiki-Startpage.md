@@ -13,6 +13,7 @@ One or more of
 * Different daily workflows when developing
 * Overview over the package landscape / or for a specific topic (like graphics / plotting)
 * What is new in Julia 0.4?
+* Deep learning with Julia
 
 
 ***
