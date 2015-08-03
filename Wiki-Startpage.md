@@ -15,6 +15,7 @@ One or more of
 * What is new in Julia 0.4?
 * Deep learning with Julia
 * Signals & Slots Implementation
+* Profiling
 
 ***
 ### Past meetings
